@@ -13,6 +13,10 @@ tap "webxsid/tap"
 brew "<formula>"
 ```
 
+## Casks
+
+Desktop apps are casks: `brew install --cask webxsid/tap/omasiv-beta`.
+
 ## Documentation
 
 `brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
