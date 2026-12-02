@@ -1,6 +1,6 @@
 cask "omasiv-beta" do
-  version "0.0.1-beta.6"
-  sha256 "e649a625f7c877b72fa02d1032bc9525cafab18154fd55068139e61e920dcaa6"
+  version "0.0.1-beta.7"
+  sha256 "458920ade61a8e8bcd79a2b7319bf60db7a1745b7ae196587626934b9045e746"
 
   url "https://github.com/Omasiv/app/releases/download/v#{version}/omasiv-#{version}-macos.dmg"
   name "omasiv"
